@@ -190,7 +190,7 @@ h3{font-size:clamp(1.15rem,1.7vw,1.4rem)}
 
 /* Search bar */
 .searchbar{
-  display:grid;grid-template-columns:1.5fr 1fr auto;gap:.7rem;
+  display:grid;grid-template-columns:1fr 1fr auto;gap:.7rem;
   background:rgba(255,255,255,.97);padding:.7rem;border-radius:20px;
   box-shadow:var(--shadow-lg);backdrop-filter:blur(10px);
 }
@@ -409,8 +409,8 @@ h3{font-size:clamp(1.15rem,1.7vw,1.4rem)}
    ABOUT
    ========================================================= */
 .split{display:grid;gap:clamp(2rem,4vw,3.6rem);grid-template-columns:1fr 1fr;align-items:center}
-.split-img{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-md);aspect-ratio:4/3.2}
-.split-img img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.split-img{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-md);aspect-ratio:4/5.2}
+.split-img img{width:100%;height:100%;object-fit:cover;transition:opacity 0.5s ease-in-out;}
 .split:hover .split-img img{transform:scale(1.05)}
 .split-img .float-card{
   position:absolute;bottom:1.2rem;left:1.2rem;right:1.2rem;
@@ -719,7 +719,7 @@ html, body{max-width:100%;overflow-x:hidden}
   .split{grid-template-columns:1fr}
   .split-img{order:-1}
   .hero-inner{max-width:100%}
-  .searchbar{grid-template-columns:1fr 1fr;padding:.6rem}
+  .searchbar{grid-template-columns:1fr;padding:.6rem}
   .searchbar .btn{grid-column:1/-1;padding:.85rem;font-size:.9rem}
 }
 
@@ -787,7 +787,7 @@ html, body{max-width:100%;overflow-x:hidden}
   .pkg-grid{grid-template-columns:1fr;gap:1.1rem}
   .pkg-body{padding:1rem 1.05rem 1.1rem}
   .pkg-title{font-size:1.08rem}
-  .pkg-desc{font-size:.82rem;margin-bottom:.75rem}
+  .pkg-desc{font-size:.82rem;margin-bottom:.20rem}
   .pkg-tags span{font-size:.6rem;padding:.2rem .5rem}
   .pkg-price-row{padding-top:.75rem;margin-bottom:.75rem}
   .pkg-price .now{font-size:1.25rem}
@@ -987,16 +987,16 @@ html, body{max-width:100%;overflow-x:hidden}
             <input id="sbDest" list="destList" placeholder="Where do you want to go?">
             <datalist id="destList"></datalist>
           </div>
-          <div class="sb-field">
-            <label for="sbCat">Category</label>
-            <select id="sbCat"></select>
-          </div>
           <button type="submit" class="btn btn-gold">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
             Search
           </button>
         </form>
-
+		        <!-- Plan My Trip Nudge -->
+        <p class="reveal d3" style="margin-top: 12px; font-size: 0.9rem; color: rgba(255,255,255,0.8);">
+          Destination not listed? <a href="#contact" style="color: var(--gold-2); font-weight: 700; text-decoration: underline;">Plan My Trip</a> Let's create a journey just for you!
+        </p>
+		
         <div class="hero-stats reveal d4">
           <div class="hero-stat"><b data-count="250" data-suffix="+">0</b><span>Happy Travellers</span></div>
           <div class="hero-stat"><b data-count="25" data-suffix="+">0</b><span>Destinations</span></div>
@@ -1167,22 +1167,24 @@ html, body{max-width:100%;overflow-x:hidden}
       <div class="container">
         <div class="split">
           <div class="split-img reveal">
-            <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=900&q=80"
-                 alt="Travel planning" onerror="this.onerror=null;this.src='https://picsum.photos/seed/about1/900/700'">
+            <img id="aboutSliderImg" src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=900&q=80" alt="Travel planning">
             <div class="float-card">
               <div class="fc-icon">✈️</div>
               <div><b>250+ travellers</b><span>Trusted us since 2018</span></div>
             </div>
           </div>
           <div class="split-text reveal d1">
-            <span class="sec-eyebrow">Our Story</span>
-            <h2>Born from a love of the road</h2>
-            <p>We began in 2012 with three friends, one laptop and a simple frustration: travel packages felt impersonal, overpriced and full of fine print.</p>
-            <p>So we built the opposite. Every itinerary we sell is one we'd happily take our own families on. Every hotel is personally vetted. Every price is what it is — no asterisks.</p>
+            <span class="sec-eyebrow">thetrip.in</span>
+            <p>At TheTrip.in, we believe that travel isn’t just about visiting new places—it’s about discovering new perspectives, creating lifelong memories, and embarking on journeys that touch the soul.</p>
+            <p>Our Specialisation: The Sacred Spiritual Circuit</p>
+			<P>We take immense pride in being premier experts in the heartland of Indian spirituality. Our deeply curated spiritual tours of Varanasi, Ayodhya, and Prayagraj offer an immersive, seamlessly managed pilgrimage experience. From witnessing the soul-stirring Ganga Aarti along the ancient ghats of Kashi and exploring the sacred heritage of Ayodhya, to taking a holy dip at the divine Triveni Sangam in Prayagraj, we handle every detail—ensuring your journey is serene, comfortable, and spiritually enriching.</P>
+			<P>Customised Domestic Travel</P>
+			<P>Every traveler is unique, and your journey should be too. Whether you are seeking a peaceful retreat in the Himalayas, a luxurious beach escape, or a cultural deep-dive through Rajasthan, we design fully tailor-made domestic itineraries. You set the pace, preferences, and style—we bring it to life with handpicked accommodations, private transport, and personalized support. Explore the World: International Tours </p>
+			<p>From iconic world capitals and scenic tropical paradises to off-the-beaten-path global adventures, our wide range of international tours brings the world closer to you. We manage visa assistance, flight bookings, guided excursions, and curated stays so you can explore global destinations with complete peace of mind.</p>
             <ul class="check-list">
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Personally tested itineraries across 60+ destinations</li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Transparent, all-inclusive pricing with zero hidden charges</li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Dedicated trip manager on WhatsApp, 24×7</li>
+				  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Local Expertise: Unmatched local insight and dedicated guides, especially across the sacred Uttar Pradesh circuit.</li>
+				  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Tailor-Made Comfort: Flexible, end-to-end itineraries crafted around your specific budget and timeline.</li>
+				  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Hassle-Free Booking: 24/7 dedicated support, transparent pricing, and complete logistics management.</li>
             </ul>
             <a href="#packages" class="btn btn-navy">Explore Our Packages</a>
           </div>
@@ -1276,7 +1278,7 @@ html, body{max-width:100%;overflow-x:hidden}
           </div>
 
           <div class="form-card reveal d1">
-            <h3>Send Us an Enquiry</h3>
+            <h3>Plan My Trip</h3>
             <p>Fill this in and we'll open WhatsApp with your details pre-filled — the fastest way to reach us.</p>
             <form id="contactForm">
               <div class="form-grid">
@@ -1432,7 +1434,7 @@ const CONFIG = {
 /* ---------------------------------------------------------------------------
    PACKAGES
    Fields:
-     id, title, destination, country, duration, price, oldPrice, rating,
+     id, title, destination, duration, price, oldPrice, rating,
      reviews, badge (optional), featured (true = show on home),
      categories [], summary, image,
      highlights [], itinerary [{day,title,desc}], inclusions [], exclusions []
@@ -1444,17 +1446,17 @@ const PACKAGES = [
     id: "Uttrakhand",
     title: "Uttrakhand Tour Package",
     destination: "Delhi • Haridwar • Rishikesh • Mussoorie • Delhi",
-    country: "India",
     duration: "05 Days / 04 Night",
     days: 5,
     price: 65000,
     oldPrice: 85000,
+	guests: "04  Adults + 02 kids above 5 year ",
     rating: 4.8,
     reviews: 214,
     badge: "Bestseller",
     featured: true,
     categories: ["Domestic", "Honeymoon", "Hill Station"],
-    summary: " ",
+    summary: "",
     image: "https://plus.unsplash.com/premium_photo-1697729690458-2d64ca777c04?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     highlights: [
       "1 – 07 seater Cab: Delhi Airport / Rly Stn /Bus Stop/Won Destination – Pickup – H a r i d w a r /Rishikesh /Mussoorie/ sightseeing – Delhi Airport / Rly Stn /Bus Stop/Won Destination – Drop"
@@ -1470,403 +1472,192 @@ const PACKAGES = [
     exclusions: ["Any Meals other than inclusions", "Personal expenses such as tips, telephone calls, room service, etc.", "Entry to any monument, guide charges and any similar charges not included in above package. Anything which is not included in the package.", "Boat Transfers, Flight & train ticket.","Gst 5%"]
   },
 
-  /* ----------------------------- 2. BALI ----------------------------- */
+  /* ----------------------------- 2. MANALI ----------------------------- */
   {
-    id: "bali",
-    title: "Bali Island Paradise",
-    destination: "Ubud • Seminyak • Nusa Penida",
-    country: "Indonesia",
-    duration: "7 Days / 6 Nights",
-    days: 7,
+    id: "Manali",
+    title: "Manali Volvo Tour Package",
+    destination: "Delhi • Manali • Delhi",
+    duration: "4 Days / 3 Nights",
+    days: 4,
     price: 54999,
     oldPrice: 66999,
+	guests: "04  Adults + 02 kids above 5 year ",
     rating: 4.9,
     reviews: 342,
     badge: "Trending",
     featured: true,
     categories: ["International", "Beach", "Honeymoon"],
-    summary: "Rice terraces, sacred temples, beach clubs and a full-day Nusa Penida island hopping adventure.",
-    image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=80",
+    summary: "",
+    image: "https://images.unsplash.com/photo-1647014070673-43bad4171631?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     highlights: [
-      "Private pool villa in Ubud for 2 nights",
-      "Nusa Penida full-day speedboat tour",
-      "Tegallalang Rice Terrace & Ubud Monkey Forest",
-      "Tanah Lot sunset temple visit",
-      "Seminyak beach club evening"
+      "Volvo Ticket & 07-Seater Cab: Delhi Bus Stop Pickup → Manali Sightseeing → Manali Bus Stop → Delhi Drop."
     ],
     itinerary: [
-      { day: "Day 1", title: "Arrive in Bali", desc: "Airport welcome with flower garland, transfer to your Ubud pool villa. Evening free." },
-      { day: "Day 2", title: "Ubud Cultural Day", desc: "Tegallalang Rice Terrace, Sacred Monkey Forest, Ubud Palace and the Art Market." },
-      { day: "Day 3", title: "Waterfalls & Temples", desc: "Tegenungan Waterfall, Tirta Empul temple and a sunset visit to Tanah Lot." },
-      { day: "Day 4", title: "Nusa Penida Island Tour", desc: "Speedboat to Nusa Penida — Kelingking Beach, Angel's Billabong and Crystal Bay snorkelling." },
-      { day: "Day 5", title: "Ubud → Seminyak", desc: "Transfer to a beachfront resort in Seminyak. Afternoon at leisure on the beach." },
-      { day: "Day 6", title: "Seminyak Free Day", desc: "Optional surfing lesson, spa or a beach club day. Sunset at La Plancha." },
-      { day: "Day 7", title: "Departure", desc: "Breakfast and airport drop-off." }
+      { day: "Day 1", title: "Delhi - Manali by Volvo Bus (550 Km – 12/13 Hours)", desc: "Start your wonderful journey to Manali by boarding the Volvo from Delhi Volvo pick up point (Guests are requested to report at scheduled time). Overnight Journey will be by Volvo.. As soon as you will enter into the terrains of Manali, you will feel cool breeze already taking all your stress away and surprising you from its jaw- dropping landscapes." },
+      { day: "Day 2", title: " Manali arrival – Check in – Local sightseeing(Half day tour)", desc: "Upon reaching Manali Stop, our Driver will greet you and transfer you to the hotel (Check In time will be as per Hotel Policy and early check-in will be  subject to availability). After fresh up enjoy Manali local sightseeing tour. Start your trip by covering Hadimba Devi Temple and Ghatotkacha Temple. The temples are dedicated to Mata Hadimba (the most worshipped deity in Himacahl) and her son Ghatotkacha, Club house, Vashist Springs and temple , Manu Temple, Nehru Kund ,The Manali Gompa ,Buddhist Monasteries, Van Vihar and the Mall Road of Manali. Overnight stay and dinner at hotel in Manali." },
+      { day: "Day 3", title: "Manali – Solang Valley – Manali (Rohtang Pass at additional cost)", desc: "Early Morning Proceed for Full Day Excursion Visiting Solang Valley. Where you can Enjoy Paragliding, Zorbing and other Adventure Activities At Solang Valley. The Magnificent Views and Natural Beauty are a Never-ending Source of Delight. Later Drive back to Manali. Night Stay in Manali." },
+      { day: "Day 4", title: "Manali – Kullu –back to Manali ( 160 kms / 7-8 hrs)", desc: "Today Morning after breakfast, we will drive you to Kullu. Kullu (1220m) was once known as kulanthapitha - the end of the habitable world. beyond rose the forbidding heights of the greater himalaya, and by the banks of the shining river beas lay the fabled silver valley. kullu got its first motorable access only after independence.the long centuries of seclusion have however allowed the area to retain considerable measures of its traditional charm. here is the core of an intricate web of numerous valleys, each of which is a visual delight and seems more beautiful than the other. the silver valley has nature's treasures that lie carelessly scattered as flowers. this wealth nestles by every tree in the splendid forests, bursts forth in the blooms and in the fruit of every orchard. here are riches which cannot be measured and echo down the ages with the words of every myth and ancient legend and glow in the warm smiles of its Later on return back to Manali by late evening. Overnight stay in the same hotel in Manali." },
+      { day: "Day 5", title: "Manali - Delhi Volvo (Overnight) (550 Km – 12/13 Hours)", desc: "After a hearty breakfast, Check out from Hotel. (Check out time is 11 AM) visit the Mall Road (on your own cost) for purchasing gifts for family and friends. Board the overnight Volvo to reach Delhi." },
+      { day: "Day 6", title: "Arrive Delhi……", desc: "Morning Arrive Delhi Drop To Airport / Railway Station / Own Destination with Sweet and Lovable Memories of Himachal........." }
     ],
-    inclusions: ["6 nights accommodation", "Daily breakfast", "Private pool villa (2 nights)", "All tours & entry tickets", "Airport transfers", "English-speaking guide"],
-    exclusions: ["International airfare", "Visa on arrival fees", "Lunch & dinner", "Optional activities"]
+    inclusions: ["Welcome drinks on arrival in hotels. (Non alcoholic)-", "03 Nights accommodation 01 Room in Hotel. ", "3 Breakfast and 3 Dinner at Hotel.", "06 Volvo Bus tickets for 06 People from Delhi to Manali and Manali to Delhi.", "All Local Sight Seeing By Individual Taxi.( 07 seater Cab)", "All applicable transportation and Hotel Taxes. All Toll Tax, parking, fuel and drive allowance"],
+    exclusions: ["§ Personal expenses such as tips, telephone calls, room service, etc.", "Rohtang pass entry permit ", "Atal tunnel & sissu sightseeing", "§ Boat Transfers, Flight & train tickets.","- Insurance - Laundry - Entry Fees - Room Heater ","Gst 5% "]
   },
 
-  /* ----------------------------- 3. DUBAI ---------------------------- */
+  /* ----------------------------- 3. EXQUISITE LADAKH ---------------------------- */
   {
-    id: "dubai",
-    title: "Dubai City of Gold",
-    destination: "Dubai • Abu Dhabi",
-    country: "UAE",
-    duration: "5 Days / 4 Nights",
-    days: 5,
+    id: "EXQUISITE LADAKH",
+    title: "Exquisite Ladakh Package",
+    destination: "Leh Palace • Shanti Stupa • Alchi Monastery (11th century monastery famous for its wall paintings) • Magnetic Hill • Hall of Fame war museum • Apricot Valley • Sangam (Confluence of Indus and Zanskar River) • Pangong Lake • Turtuk Village (The last village at India and Pakistan border)) • Chang La (Second highest motorable pass in the world) • Thiksey Monastery, Shey Palace, Rancho’s School from 3 Idiots • Khardung La (Highest motorable mountain pass in the world) • Nubra Valley Cold Desert ",
+    duration: "7 Days / 6 Nights",
+    days: 7,
     price: 46999,
     oldPrice: 57999,
+	guests: "04  Adults",
     rating: 4.7,
     reviews: 289,
-    badge: "Family Favourite",
+    badge: "Favourite",
     featured: true,
     categories: ["International", "Family", "City"],
-    summary: "Burj Khalifa, desert safaris and the sheer scale of Abu Dhabi — the perfect short-haul luxury break.",
-    image: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80",
+    summary: "",
+    image: "https://images.unsplash.com/photo-1606857090627-27ca46667290?q=80&w=867&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     highlights: [
-      "Burj Khalifa 124th floor entry",
-      "Desert safari with BBQ dinner & belly dance",
-      "Dubai Marina dhow cruise dinner",
-      "Abu Dhabi Sheikh Zayed Grand Mosque",
-      "Dubai Mall & fountain show"
+      "Spectacularly jagged, arid mountains enfold this magical Buddhist ex-kingdom. Picture- perfect gompas (Tibetan Buddhist monasteries) dramatically crown rocky outcrops next to fluttering prayer flags and whitewashed stupas, while prayer wheels spun clockwise release merit-making mantras. Gompa interiors are a riot of golden Buddhas and intricately colorful murals and home to red-robed monks. It's a little corner of Tibet marooned in the furthest reaches of India. Welcome to the Land of High Mountain Passes."
     ],
     itinerary: [
-      { day: "Day 1", title: "Arrive in Dubai", desc: "Meet & greet at the airport, hotel check-in and evening Dubai Mall fountain show." },
-      { day: "Day 2", title: "City Tour + Burj Khalifa", desc: "Dubai Frame, Jumeirah Beach, Palm Jumeirah and Burj Khalifa at sunset." },
-      { day: "Day 3", title: "Abu Dhabi Day Trip", desc: "Sheikh Zayed Grand Mosque, Emirates Palace and Ferrari World photo stop." },
-      { day: "Day 4", title: "Desert Safari", desc: "Dune bashing, camel ride, henna and a BBQ dinner under the stars. Morning at leisure." },
-      { day: "Day 5", title: "Departure", desc: "Breakfast, last-minute shopping at the Gold Souk and airport transfer." }
+      { day: "Day 1", title: "Fly to Leh | Arrival | Acclimatization day | Leh Local ", desc: "Situated at an altitude of above 3,600 meters from the sea level, Leh is the second largest district in the country. You will be flying over long stretches of snow-covered Himalayan mountains, which will make it evident why it’s impossible to reach Ladakh by road in the winters. The moment you land in Leh, a cold and crisp air will greet you, and you will experience a drastic change in the temperature and altitude. The chill in the air will serve only as a preview of the temperatures of your upcoming holiday. Be sure to take enough rest to acclimatize to the weather here and remember to drink enough water and keep yourself hydrated. After lunch you will proceed for local sightseeing to get you acclimatize. Sightseeing includes Leh Palace, Shanti Stupa and evening self- exploration of Leh market.- Overnight in Leh. " },
+      { day: "Day 2", title: "Sham Valley | Magnetic Hill | Sangam | Alchi Monastery ", desc: "Keep your cameras handy, as today you will be visiting the picturesque western side of Ladakh (Sham Valley) which is also known as the Apricot Valley known for its apricot and walnut trees. The drive to Sham Valley is full of breathtaking scenery. En-route you will stop at Pathar Sahib Gurdwara, Magnetic Hill and Sangam of Indus and Zanskar River. Today’s destination is Alchi Village where you will visit the oldest monastery of Ladakh. You can also indulge in rafting in the majestic Zanskar river. On the way back to Leh you can visit the Hall of Fame War Memorial. Overnight in Leh. " },
+      { day: "Day 3", title: "Leh | Khardung La | Hunder Sand Dunes in Nubra Valley ", desc: "Today you will be going to Nubra Valley en-route Khardung-La which is world’s second highest motorable pass and gateway to Siachen Glacier. Reach hotel in Hunder by lunch, freshen up and proceed towards Hunder Sand Dunes where you can experience Bacterian Double Humped Camel ride on the ancient silk route. Overnight in Hunder " },
+      { day: "Day 4", title: "Hunder | Turtuk ", desc: "After having breakfast at the hotel you will proceed towards Turtuk which is also known as the last village of India. Self-explore Turtuk village by walk get high on apricot overdose, interact with the locals. Return to the hotel in Hunder by evening and spend your evening at leisure. Overnight in Hunder" },
+      { day: "Day 5", title: "Nubra Valley to Pangong Lake ", desc: "Today you will be travelling to Pangong Lake en-route Shayok Valley. En-route you will be able to enjoy the exquisite view of mighty Karakoram range and Shayok river. Reach Pangong Lake by noon, visit 3 Idiots shooting point and enjoy the beauty of the majestic Pangong Lake. Pangong Lake is one of the most beautiful high altitude lake of Ladakh with 30% of the lake situated in Indian territory and 70% in China. Spend rest of the day at leisure by Pangong Lake at the camp. Try to wake up early next morning to witness the magical sunrise at Pangong Lake. Overnight at Pangong" },
+	  { day: "Day 6", title: " Pangong Lake | Chang La | Thiksey Monastery | Rancho’s School ", desc: "After breakfast at the camp, you will head towards Chang La which is the second highest motorable pass at 17,590 ft above sea level. Enroute you will cross Changthang wildlife sanctuary where you can spot Himalayan Marmots and Tibetan Wild Ass in their habitat. Before reaching Leh you will visit Thiksey Monastery and Rancho’s School. Evening free time at Leh market. Overnight in Leh "},
+	  { day: "Day 7", title: "Departure ", desc: "After breakfast, you will be checking out of the hotel and will get transferred to the airport. Your experience of lifetime adventure does not end here but it’s just a beginning."}
     ],
-    inclusions: ["4 nights 4★ hotel stay", "Daily breakfast", "All listed tours & tickets", "Desert safari with dinner", "Return airport transfers", "Dubai tourist visa assistance"],
-    exclusions: ["International airfare", "Lunch & dinner (unless specified)", "Tourism Dirham fee", "Personal expenses"]
+    inclusions: ["Meet and greet by our representative on arrival. ", "03 nights accommodation in Super Deluxe room at Ananda Ladakh Hotel in Leh or similar. (2 Rooms on Double Sharing) ", "02 nights accommodation in Super Deluxe Cottages at Royal Deluxe Resort in Nubra Valley or similar. (2 Rooms on Double Sharing) ", "01 night accommodation in Super Deluxe Luxury tent in Nature’s Nest at Pangong lake or similar. (2 Rooms on Double Sharing) ", "All breakfasts and dinners at the hotels. ", "Transportation by SUV (Innova) / for arrival / departure transfers, itinerary and pick up / drop and all sightseeing as per mentioned in the itinerary.","Oxygen cylinder while visiting high altitude areas like Khardung-La and Nubra Valley and Pangong Lake (4 days). ","Double Humped Camel ride in Nubra Valley.","Hall of Fame museum and Zorawar Fort entry tickets. ","Complimentary local tour guide on day 1 and 2 if needed.","LAHDC compulsory Environmental Fees, Inner Line Permits, Parking Fees, Toll tax for visiting Nubra Valley and Pangong Lake. ","One mineral water bottle per person every-day. "],
+    exclusions: ["Clothing of personal nature like gumboots, down jackets and beanie etc. ", "Tips, laundry, liquors, wines, telephone charges and items of personal nature.", "Transportation is not on disposal basis. It is strictly as per the program, any extra running will be charges extra. ", "Any expenses arising out of unforeseen circumstances like flight delay / cancellation / hike in fare, strike, medical emergency or any other calamity. ","Museum, monastery and activities tickets (rafting, camel ride, biking etc). Which can be availed on spot if interested. ","Any other item not mentioned in the cost include section. "]
   },
 
-  /* --------------------------- 4. MALDIVES --------------------------- */
+  /* --------------------------- 4. KASHMIR TOUR PACKAGE --------------------------- */
   {
-    id: "maldives",
-    title: "Maldives Luxury Honeymoon",
+    id: "KASHMIR TOUR PACKAGE",
+    title: "Kashmir Tour Package",
     destination: "Male • North Malé Atoll",
-    country: "Maldives",
-    duration: "4 Days / 3 Nights",
-    days: 4,
+    duration: "6 Days / 5 Nights",
+    days: 6,
     price: 79999,
     oldPrice: 94999,
+	guests: "02 Adults",
     rating: 4.9,
     reviews: 176,
-    badge: "Honeymoon Special",
+    badge: " Special",
     featured: true,
     categories: ["International", "Honeymoon", "Beach"],
-    summary: "Overwater villa, turquoise lagoon, candlelit dinners and pure, uninterrupted romance.",
-    image: "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=900&q=80",
+    summary: "",
+    image: "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     highlights: [
-      "Overwater villa with private deck",
-      "All-inclusive meal plan",
-      "Sunset dolphin cruise",
-      "Couples spa session",
-      "Complimentary honeymoon cake & décor"
+      "Jammu and Kashmir is home to several valleys such as the Kashmir Valley, Chenab Valley, Sindh Valley, and Lidder Valley. Kashmir is one of the major tourist attractions where lacs of tourists visit Srinagar, Sonamarg, Gulmarg, Pahalgam, and etc on the other hand Vaishno Devi temple and Amarnath Temple are the major Pilgrimages in J&K. Kashmir Valley is one of the top tourist destinations of India. The decrease in violence in the union territory has boosted the territory's economy, specifically tourism."
     ],
     itinerary: [
-      { day: "Day 1", title: "Arrive in Male", desc: "Speedboat transfer to your resort. Welcome drinks and a romantic candlelit dinner." },
-      { day: "Day 2", title: "Water Villa Day", desc: "Snorkelling at the house reef, optional water sports and a sunset dolphin cruise." },
-      { day: "Day 3", title: "Relax & Spa", desc: "Couples spa treatment, floating breakfast and a private beach dinner." },
-      { day: "Day 4", title: "Departure", desc: "Leisurely breakfast and speedboat transfer back to Male airport." }
+      { day: "Day 1", title: "SRINAGAR – LOCAL SIGHTSEEING", desc: "On arrival at Srinagar, you will be met by our representative at the airport and assistance on arrival and proceed to Hotel check-in. Srinagar is also known as Paradise on Earth and The Venice of Asia. Afternoon tour of world famous Mughal Gardens visiting the Nishat Bagh (The garden of pleasure) and Shalimar Bagh (Abode of love), Chesh Ma Shahi (Royal Spring garden) and Shankracharya temple where from you will have the fantastic view of the whole Srinagar city and lakes. Evening enjoy Shikara ride on dal lake on your own cost  experience the inner parts of Dal Lake. Overnight and dinner at Hotel in Srinagar." },
+      { day: "Day 2", title: "SRINAGAR – SONMARG- SRINAGAR", desc: "After breakfast leave for Sonamarg. The name Sonamarg is derived from two Kashmiri words Son & Marg  which means Gold & Meadow, when put togetherit means Meadow of Gold The drive from Srinagar to Sonamarg is very beautiful as you will pass through some towns and villages. visit also famous glacier known as Thajiwas glacier.come back to Srinagar for overnight stay." },
+      { day: "Day 3", title: "SRINAGAR – GULMARG -SRINAGAR ", desc: "After breakfast proceed to Gulmarg “Meadow of Flowers” Discovered by the Kashmiri romantic poet in the 16th century who was inspired with its grassy slopes covered with wild flowers. In winter Gulmarg looks more beautiful due to heavy snow fall, and turns into India's premier Ski resort inwinter. Gulmarg has one of the best ski slopes in the world and highest golf course with 18 holes,upon arrival at Gulmarg you can enjoy Gondola Cable Car (Optional/On Direct Payment Basis) offers rides to the upland meadows of Kongdori and beyond to the top of Apharwat range to a height of14000 ft. for viewing the Himalayan Peaks in summer in   overnight stay in Srinagar." },
+      { day: "Day 4", title: "SRINAGAR – PAHALGAM(STAY)", desc: "Early in the morning leave for Pahalagam which is about 140 km  the ‘valley of shepherds’ which is situated at the confluence of the streams flowing from river Lidder and Sheeshnag Lake. En route visit the Awantipora ruins, an 1100 year old temple dedicated to Lord Vishnu and built by King Awantivarman. On arrival into Pahalgam Pahalgam is one of the must see places in Kashmir. With numerous places to see in Pahalgam, it has emerged as the go to destination for all kind Here is a list of most famous places to visit in Pahalgam and near it for your memorable vacation. Keep scrolling down and read along! " },
+	  { day: "Day 5", title: "SRINAGAR -(HOUSBOAT  STAY)", desc: "The morning after Breakfast Check out from pahalgam Hotel and drive to Srinagar (90kms 02:30.hrs).on the way visit the saffron/bat /dry fruits Pampore market   Check into Houseboat.Do some Shikara ride in the Famous Dal Lake and in the evening do some shopping in handicraft Market.Dinner and overnight stay at houseboat. Evening enjoy Shikara ride on dal lake for 01 hour to experience the inner parts of Dal Lake."},
+	  { day: "Day 6", title: "DEPARTURE", desc: "This is the final day of your amazing trip after breakfast, checkout from the hotel do some shopping at the famous lal chowk market then our cab will pick you up to Srinagar airport "}
     ],
-    inclusions: ["3 nights overwater villa", "All-inclusive meals & select drinks", "Return speedboat transfers", "Sunset dolphin cruise", "Couples spa session", "Honeymoon amenities"],
-    exclusions: ["International airfare", "Green tax & service charges", "Premium alcohol", "Water sports (unless specified)"]
+    inclusions: ["Accommodation in Double sharing basis all the above Mentioned Hotels.", "Airport Assistance on Arrival & Departure.", "All transfers and sightseeing will be as per Itinerary.", "Daily Breakfast and Dinner at All Hotels.", "1 Hours shikara ride", "All transfers and sightseeing will be as per Itinerary.","Transfers And Sightseeing By Non-Air Conditioned Vehicle as per strength.","All Toll Taxes, Parking Charges & Driver Allowances included.","All Hotel Taxes & Service Taxes. HONYEMOON IN HOUSEBOAT"],
+    exclusions: ["Gardens & Monuments Entrance fees and guide charges, where ever applicable.", "Item of personal nature, laundry, room service, telephone, alcoholic or non alcoholic, beverages, room heaters, and video camera fees etc.", "Any other services not specifically mentioned in the inclusions.", "Optional activities mentioned in the itinerary.Pahalgam sightseeing Zero point sonmarg","In CASE  our cab is not allowed from Tagamarg 14km before Gulmarg and in Sonmagar also , due to heavy snow o n roads , You have take Cabs with chains on your own payment to avoid the accidents  .as per Government rules and regulations "]
   },
 
-  /* -------------------------- 5. SWITZERLAND ------------------------- */
+  /* -------------------------- 5. Kedarnath Package ------------------------- */
   {
-    id: "switzerland",
-    title: "Switzerland Alpine Dream",
-    destination: "Zurich • Lucerne • Interlaken • Zermatt",
-    country: "Switzerland",
-    duration: "8 Days / 7 Nights",
-    days: 8,
+    id: "Kedarnath Package",
+    title: "Kedarnath Package",
+    destination: "Dehradun • Haridwar • Guptkashi • Kedarnath",
+    duration: "4 Days / 3 Nights",
+    days: 4,
     price: 129999,
     oldPrice: 154999,
     rating: 4.9,
-    reviews: 98,
+    reviews: 438,
     badge: "Premium",
     featured: true,
     categories: ["International", "Adventure", "Hill Station"],
-    summary: "Glacier trains, snow-capped peaks and postcard Swiss towns — the ultimate bucket-list European holiday.",
-    image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=900&q=80",
+    summary: "",
+    image: "https://wallpapers.com/images/hd/kedarnath-temple-banners-4k-9pd6c84fjldyenjg.webp",
     highlights: [
-      "Mt. Titlis with rotating Rotair cable car",
-      "Jungfraujoch — Top of Europe",
-      "GoldenPass scenic train ride",
-      "Zermatt & the Matterhorn",
-      "Swiss Travel Pass (8 days)"
+      "Kedarnath is very famous temple of India. Kedarnath is located in Uttarakhand which is located in north India and knownasDevbhoomi(land of gods). Kedarnath is one of the 12 Jyotirling of Shiva and surrounded by Himalayan mountains of Uttarakhand. Since ancient time, the importance of this temple as pilgrimage destination has grown considerably. Kedarnath along with Gangotri Yamunotri & Badrinath is knownasChardham,is currently one of the most famous pilgrimage circuits in India among Hindu pilgrims across the world. Every year thousands of tourists visit these holy temples to get blessing as well as mesmerised by beauty of Himalaya. It will be certainly great experience for pilgrims as well as nature lovers."
     ],
     itinerary: [
-      { day: "Day 1", title: "Arrive in Zurich", desc: "Airport pickup, hotel check-in and a relaxed evening walking the Old Town." },
-      { day: "Day 2", title: "Zurich → Lucerne", desc: "Chapel Bridge, Lion Monument and a lake cruise on Lake Lucerne." },
-      { day: "Day 3", title: "Mt. Titlis Excursion", desc: "Rotair cable car, cliff walk and snow activities at 3,020 m." },
-      { day: "Day 4", title: "Lucerne → Interlaken", desc: "Scenic GoldenPass train journey. Evening stroll by Lake Brienz." },
-      { day: "Day 5", title: "Jungfraujoch", desc: "Cogwheel train to the Top of Europe — Sphinx observatory and the Ice Palace." },
-      { day: "Day 6", title: "Interlaken → Zermatt", desc: "Travel to the car-free alpine village with views of the Matterhorn." },
-      { day: "Day 7", title: "Gornergrat & Back to Zurich", desc: "Morning cogwheel ride to Gornergrat, then train back to Zurich." },
-      { day: "Day 8", title: "Departure", desc: "Breakfast and airport transfer." }
+      { day: "Day 1", title: "Dehradun/Haridwar Guptkashi(220kms/8hrs)Height:1319 MTS.", desc: "Morning meet our representative at your Hotel / Airport / Railway Station. After some basic information start your journey to Guptkashi.. Drive towards Guptkashi via Rudraprayag. Enroute you can see the beautiful river Mandakini and Alaknanda Sangam at Rudraprayag. The Mandakini river comes from Kedarnath, drive alongside the river to reach Guptakashi, visit Ardh Narishwar Temple in Guptakashi. Check into the hotel arrival in Guptakashi. Overnight stay at Guptakashi. <strong>(Meals: Breakfast & Dinner)</strong> <p> <strong>Rudraprayag:- </strong> It is one of the PanchPrayag (five confluences) of Alaknanda River. It is confluence of rivers Alaknanda and Mandakini. Kedarnath, a Hindu holy town is located 86 km from Rudraprayag.</p> <p> <strong>Guptakashi:-</strong>The name Gupt Kashi means Hidden Benares. According to mythology when the Pandava brothers were searching for the Lord Shiva, Shiva first concealed himself at Guptkashi. Later from there he wentfurther up tothe valley of Kedarnath, where the Pandavas finally got their wish fulfilled. Kedarnath pandas (priests) live in Guptkashi during the winter months, and after the Kedarnath temple closes for the winter, the image of Kedarnath passes through Gupt Kashi on its way to Ukhimath (across the valley), where it stays for the winter.</p> <p><strong>Guptkashi Weather:-</strong>pleasant in summer, the temperature ranges from 25-30 degree Celsius. Cold in winters.</p>" },
+      { day: "Day 2", title: "Guptkashi / / Kedarnath (30kms by road & 14kms Trek one way) Height:3384 MTS.", desc: "<p>Morning after breakfast, today we will go to Kedarnath. To reach Kedarnath you will have two options. One if by trekking and other is by Air via Helicopter.</p> <p><strong>By Helicopter:-</strong>Morning our driver will transfer you to your Helipad location (Phata, Guptkashi, Sirsi etc) as per helicopter ticket time. Kindly inform the driver timings of helicopter mentioned on the ticket previous day. Different aviation has different location for their helicopter service. Our driver will provide you pick and drop to hotel. Kindly inform the driver timings of helicopter mentioned on the ticket. Advance booking is highly recommended for the helicopter.</p> <p><strong>By Trek:-</strong>To reach Kedarnath by trekking route first you have to reach Gaurikund. We will drive to Sonprayag early in the morning after breakfast. Our car will drop to Sonprayag. From Sonprayag 5 kms drive to Gaurikund local jeep is available. This sharing basis jeep guests can book directly at own cost. Gaurikund to Kedarnath is further 14 Kms trek.</p><p>After reaching the Kedarnath visit Kedarnath Temple. Check in to the hotel/ashram. Visit Shankaracharya Samadhi. Overnight stay at Kedarnath. (Meals: Breakfast and Dinner)</p> <p><strong>Kedarnath:-</strong>The Kedarnath shrine, one of the 12 jyotirlingas of Lord Shiva, is a scenic spot situated, against the backdrop of the majestic Kedarnath range. Kedar is another name of Lord Shiva. According to legend, the Pandavas after having won over the Kaurava in the Kurukshetra war, felt guilty of having killed their own brothers and sought the blessings of Lord Shiva for redemption. He eluded them repeatedly and while fleeing took refuge at Kedarnath in the form of a bull. On being followed he dived into the ground, leaving his hump on the surface. The remaining portions of Lord Shiva appeared at four other places and are worshipped there as his manifestations. The arms appeared at Tungnath, the face at Rudranath, the belly at Madhmaheshwar and his locks (hair) with head at Kalpeshwar. Kedarnath and the four above-mentioned shrines are treated as PanchKedar.</p><p><strong>Kedarnath Weather :-</strong>Duetoits high altitude the weather in Kedarnath remains cold for most part of the year. Summer here is cool and pleasant while winter is severe. During summer season the temperature varies around 20°Celsius. Light woolen wear is recommended. Winter season in Kedarnath is severe with mercury falling to as low as 0°Celsius. During this time the place experiences snowfall as well. Due to the extreme climatic conditions, this time is usually avoided by tourists.</p>" },
+      { day: "Day 3", title: "Kedarnath / / Guptkashi (30 kms by road & 14 kms Trek one way) Height: 3384 MTS.", desc: "<p>Morning after breakfast explore nearby areas by walk at Kedarnath. Later reach Guptkashi as per your choice by trek or Helicopter.</p><p><Strong>By Helicopter:</strong> Inform the driver when you leave for Kedarnath about your approximate return time and helipad name according to ticket. Our driver will pick up you from helipad and transfer you to your hotel.</p><p><Strong>By Trek:- </Strong>Inform the driver approximate return time. Once you reach Gaurikund from Kedarnath by trek you can take local jeep till Sonprayag. Our driver will meet here. Due to parking issue keep driver’s contact number with you and call him when you reach sonprayag so he can pick up you. Gaurikund to Sonprayag local jeep at your own cost. Get packed breakfast from hotel to start early. Horse / Pony/Palakhi is also available for trekking at Gaurikund. Guests can book that at own cost.</p><p>At arrival check in to hotel in Guptkashi. Overnight stay at Guptkashi. (Meals: Breakfast and Dinner)</p>" },
+      { day: "Day 4", title: "Guptkashi Haridwar / Dehraun Drop (220 Kms / 7 Hrs)", desc: "<p> Morning after breakfast, checkout from hotel. Drive for Dehradun / Haridwar.Drop at Dehradun / Haridwar Hotel / Airport / railways tation</p>" }
     ],
-    inclusions: ["7 nights 3★/4★ hotels", "Daily breakfast", "8-day Swiss Travel Pass", "Mt. Titlis & Jungfraujoch tickets", "All train transfers", "Indian / English-speaking guide"],
-    exclusions: ["International airfare", "Schengen visa fees", "Lunch & dinner", "City taxes & personal expenses"]
+    inclusions: [" 03 Nights Stay as per the above mentioned hotels.", "Meals as mentioned above (03 Breakfast and 03 Dinner).", "Transfer and sightseeing as per itinerary & Vehicle mentioned above by (AC in non hill areas only.)", "All toll tax, parking, fuel and driver allowances."],
+    exclusions: ["Extra Meals, Drinks & things not mentioned in including.", "Guide / Entry Fees / Cable Car / Ropeway", "Adventure activities: Rafting / Bungy / Paragliding / Rope Activities / Boat Ride / Jungle Safari.", "Air / Train / Helicopter Tickets unless mentioned.","Horse / Porter etc for Trekking.","Travel & Medical Insurance."]
   },
 
-  /* --------------------------- 6. THAILAND --------------------------- */
+  /* --------------------------- 6. Ayodhya --------------------------- */
   {
-    id: "thailand",
-    title: "Thailand Phuket & Bangkok",
-    destination: "Bangkok • Phuket • Phi Phi",
-    country: "Thailand",
-    duration: "6 Days / 5 Nights",
-    days: 6,
+    id: "Ayodhya",
+    title: "Varanasi (Kashi), Prayagraj & Ayodhya package",
+    destination: "Varanasi • Prayagraj • Ayodhya",	
+    duration: "4 Days / 3 Nights",
+    days: 4,
     price: 38999,
     oldPrice: 47999,
+	guests: "02 Adults",
     rating: 4.7,
     reviews: 305,
     badge: "Best Value",
     featured: true,
     categories: ["International", "Beach", "Family"],
-    summary: "Temples, floating markets and turquoise Andaman beaches — Thailand's greatest hits in one trip.",
-    image: "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=900&q=80",
+    summary: "",
+    image: "https://images.unsplash.com/photo-1713781357725-02967b14a633?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     highlights: [
-      "Phi Phi Islands speedboat tour with lunch",
-      "Bangkok Grand Palace & Wat Pho",
-      "Chao Phraya dinner cruise",
-      "James Bond Island canoeing",
-      "Patong Beach nightlife"
+      "Explore the spiritual beauty of Varanasi, Prayagraj & Ayodhya in one memorable pilgrimage journey.  Experience the divine Ganga Aarti, sacred temples and holy Triveni Sangam. joy comfortable hotel accommodation with a private AC Sedan for transfers and sightseeing. Discover the spiritual heritage of Kashi Vishwanath, Ram Janmabhoomi and other sacred destinations."
     ],
     itinerary: [
-      { day: "Day 1", title: "Arrive in Bangkok", desc: "Airport transfer, hotel check-in and an evening at Asiatique riverfront." },
-      { day: "Day 2", title: "Bangkok City Tour", desc: "Grand Palace, Wat Pho reclining Buddha and a Chaophraya dinner cruise." },
-      { day: "Day 3", title: "Bangkok → Phuket", desc: "Flight to Phuket, transfer to hotel, evening free at Patong Beach." },
-      { day: "Day 4", title: "Phi Phi Island Tour", desc: "Speedboat to Maya Bay, Pileh Lagoon, Bamboo Island with snorkelling and lunch." },
-      { day: "Day 5", title: "James Bond Island", desc: "Phang Nga Bay canoeing, sea caves and a sunset beach dinner." },
-      { day: "Day 6", title: "Departure", desc: "Breakfast and airport transfer." }
+      { day: "Day 1", title: "Arrival (Pickup from Airport/Railway Station to Hotel", desc: "Arrival (Pickup from Airport/Railway Station to Hotel) in Varanasi + Evening Boat Ride (Boat Charge Exclude) + Ganga Ceremony (Maha Aarti) (Overnight Stay at Hotel in Varanasi)" },
+      { day: "Day 2", title: "Holy Dip in River Ganga ji", desc: "Holy Dip in River Ganga ji + Shri Kashi Vishwanath Temple + Maa Annapurna Temple + Maa Vishalakshi Shakti Peeth + Evening Silk Weaving Center Tour + Shopping + Banaras Hindu University (Birla Temple) + Maa Durga Temple + Sankat Mochan Temple + Mani Temple (Overnight Stay at Hotel in Varanasi)" },
+      { day: "Day 3", title: " Varanasi - Prayagraj (135 Km/03 Hrs.)", desc: "Varanasi - Prayagraj (135 Km/03 Hrs.) + Prayag Triveni Sangam Darshan + Shri Bde Hanuman Ji Temple + Shri Adi Shankar Vimana Mandapam Temple + Maa Alopi Shakti Peeth Temple + Prayagraj - Ayodhya (190 Km/05 Hrs.) (Overnight Stay at Hotel in Ayodhya)" },
+      { day: "Day 4", title: "Ayodhya Temple Tour", desc: "Ayodhya Temple Tour (Shri Ram Janm Bhoomi Temple + Hanuman Garhi + Lata Mangeshkar Chowk + Saryu River + Saryu Ghat + Ram Ki Paidi) + Departure (Drop to Ayodhya Airport/Ayodhya Cant Railway Station) ......Your Pilgrimage tour ends with unforgettable sweet memories of Varanasi (Kashi), Prayagraj & Ayodhya.." }
     ],
-    inclusions: ["5 nights 3★/4★ hotels", "Daily breakfast", "Bangkok–Phuket domestic flight", "All island tours with lunch", "Airport transfers", "Thai visa assistance"],
-    exclusions: ["International airfare", "National park fees (some)", "Dinner (unless specified)", "Optional water sports"]
+    inclusions: ["Traditional Welcome on arrival.", "Welcome Drink on Arrival.", "Accommodation as per the plan.", "Pickup and Drop.", "Complementary Assistance Service in Varanasi.", "Transfers and sightseeing in the private air conditioned vehicle as per itinerary."," Inclusive all toll and taxes","All the Driver allowance and Fuel charges and Parking Charges Included."],
+    exclusions: [" Any Meals Other than Inclusions.", "Any of the Rituals (Puja, Pandit Ji, Mala-Ful) charges.", "Personal  expenses such as tips, telephone calls, room service, etc. ", "Entry to any monument, guide charges and any similar charges not included in the above package. ","Some of the near temple area there is no vehicle zone, they can book by own electronic vehicle.","Anything which is not included in the package. ","Boat Transfers, Flight & train ticket, 05% GST"]
   },
 
-  /* -------------------------- 7. RAJASTHAN --------------------------- */
+  /* -------------------------- 7. kathmandu --------------------------- */
   {
-    id: "rajasthan",
-    title: "Rajasthan Royal Heritage",
-    destination: "Jaipur • Jodhpur • Udaipur",
-    country: "India",
-    duration: "7 Days / 6 Nights",
-    days: 7,
+    id: "kathmandu",
+    title: "gorakhpur to kathmandu package",
+    destination: "gorakhpur • kathmandu",
+    duration: "6 Days / 5 Nights",
+    days: 6,
     price: 32999,
     oldPrice: 39999,
     rating: 4.8,
     reviews: 187,
-    badge: "Heritage",
+    badge: "Best Value",
     featured: true,
     categories: ["Domestic", "Family", "Heritage"],
-    summary: "Palaces, forts and lakes — a royal road trip through India's most colourful state.",
-    image: "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=900&q=80",
+    summary: "",
+    image: "https://images.unsplash.com/photo-1605640840605-14ac1855827b?q=80&w=1033&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     highlights: [
-      "Amber Fort elephant ride in Jaipur",
-      "Mehrangarh Fort in Jodhpur",
-      "Udaipur Lake Pichola boat ride",
-      "Heritage haveli stay",
-      "Traditional Rajasthani dinner with folk dance"
+      "Explore the spiritual and scenic beauty of Kathmandu, Pokhara & Muktinath. Seek divine blessings at Gorakhnath Temple, Pashupatinath Temple, Manokamna Temple & Muktinath Dham. Discover beautiful Himalayan landscapes, serene lakes, waterfalls, caves and famous local attractions. Enjoy a memorable 6-day pilgrimage journey filled with spirituality, natural beauty and unforgettable experiences."
     ],
     itinerary: [
-      { day: "Day 1", title: "Arrive in Jaipur", desc: "Check-in and evening at Chokhi Dhani village for a cultural dinner." },
-      { day: "Day 2", title: "Jaipur Sightseeing", desc: "Amber Fort, Hawa Mahal, City Palace and Jantar Mantar." },
-      { day: "Day 3", title: "Jaipur → Jodhpur", desc: "Drive to the Blue City. Evening walk through the old blue lanes." },
-      { day: "Day 4", title: "Jodhpur Sightseeing", desc: "Mehrangarh Fort, Jaswant Thada and the bustling Sardar Market." },
-      { day: "Day 5", title: "Jodhpur → Udaipur", desc: "Drive via Ranakpur Jain Temple. Evening at Lake Pichola." },
-      { day: "Day 6", title: "Udaipur Sightseeing", desc: "City Palace, Jagdish Temple, Saheliyon Ki Bari and a sunset boat ride." },
-      { day: "Day 7", title: "Departure", desc: "Breakfast and transfer to Udaipur airport." }
+      { day: "Day 1", title: "gorakhpur to kathmandu", desc: "gorakhpur to kathmandu via gorakhnath temple darshan stay in kathmandu." },
+      { day: "Day 2", title: "kathmandu local sight seeing", desc: "1- pashupatinath temple.  2- gujeswori temple .  3- buddha stupa. 4- swayambhunath ( monkey temple).  5- budhaneelkanth ( jal narayan)." },
+      { day: "Day 3", title: "kathmandu to pokhara", desc: "kathmandu to pokhara via manokamna darshan stay in pokhara." },
+      { day: "Day 4", title: " pokhara to muktinath darshan", desc: " pokhara to muktinath darshan way to pokhara stay." },
+      { day: "Day 5", title: "pokhara local sight seeing.", desc: "1- bindwasini temple. 2- seti river. 3- bat cave. 4- mahendra cave. 5- devis fall. 6- gupteshwar cave. 7- fewa lake ( barahi temple)." },
+      { day: "Day 6", title: "pokhara to gorakhpur drop.", desc: "pokhara to gorakhpur drop." }
     ],
-    inclusions: ["6 nights heritage & 4★ hotels", "Daily breakfast & dinner", "Private AC vehicle throughout", "All monument entry tickets", "Elephant ride at Amber Fort", "Local guide in each city"],
-    exclusions: ["Flights / trains", "Lunch & personal expenses", "Camera fees", "Tips & gratuities"]
+    inclusions: [" "],
+    exclusions: [" "]
   },
-
-  /* --------------------------- 8. KASHMIR ---------------------------- */
-  {
-    id: "kashmir",
-    title: "Kashmir Valley Delight",
-    destination: "Srinagar • Gulmarg • Pahalgam",
-    country: "India",
-    duration: "6 Days / 5 Nights",
-    days: 6,
-    price: 28999,
-    oldPrice: 35999,
-    rating: 4.8,
-    reviews: 231,
-    badge: "Seasonal",
-    featured: false,
-    categories: ["Domestic", "Hill Station", "Honeymoon"],
-    summary: "Dal Lake shikaras, snow meadows of Gulmarg and the pine valleys of Pahalgam.",
-    image: "https://images.unsplash.com/photo-1566837945700-30057527ade0?auto=format&fit=crop&w=900&q=80",
-    highlights: [
-      "Deluxe houseboat stay on Dal Lake",
-      "Shikara ride at sunset",
-      "Gulmarg Gondola cable car",
-      "Betaab Valley & Aru Valley",
-      "Mughal Gardens of Srinagar"
-    ],
-    itinerary: [
-      { day: "Day 1", title: "Arrive in Srinagar", desc: "Houseboat check-in, shikara ride on Dal Lake and evening at leisure." },
-      { day: "Day 2", title: "Srinagar → Gulmarg", desc: "Drive to Gulmarg, Gondola ride and a walk through the snow meadows." },
-      { day: "Day 3", title: "Gulmarg → Pahalgam", desc: "Scenic drive via Awantipora. Evening by the Lidder river." },
-      { day: "Day 4", title: "Pahalgam Valleys", desc: "Betaab Valley, Aru Valley and Chandanwari with a pony ride option." },
-      { day: "Day 5", title: "Pahalgam → Srinagar", desc: "Mughal Gardens — Nishat, Shalimar and Chashme Shahi. Shopping at Lal Chowk." },
-      { day: "Day 6", title: "Departure", desc: "Breakfast and airport transfer." }
-    ],
-    inclusions: ["5 nights hotels + houseboat", "Daily breakfast & dinner", "Private vehicle with driver", "Shikara ride", "Gulmarg Gondola (Phase 1)", "All tolls & parking"],
-    exclusions: ["Airfare", "Lunch", "Pony ride & ATV charges", "Personal expenses"]
-  },
-
-  /* ----------------------------- 9. GOA ----------------------------- */
-  {
-    id: "goa",
-    title: "Goa Beach Vibes",
-    destination: "North Goa • South Goa",
-    country: "India",
-    duration: "4 Days / 3 Nights",
-    days: 4,
-    price: 15999,
-    oldPrice: 19999,
-    rating: 4.6,
-    reviews: 412,
-    badge: "Quick Getaway",
-    featured: false,
-    categories: ["Domestic", "Beach", "Family"],
-    summary: "Sun, sand and susegad — the perfect long-weekend escape with beaches, forts and shacks.",
-    image: "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=900&q=80",
-    highlights: [
-      "Baga & Calangute beach time",
-      "Fort Aguada & Chapora Fort",
-      "Dudhsagar waterfall jeep safari (optional)",
-      "Mandovi river sunset cruise",
-      "Old Goa churches tour"
-    ],
-    itinerary: [
-      { day: "Day 1", title: "Arrive in Goa", desc: "Airport pickup, hotel check-in and evening at Baga Beach." },
-      { day: "Day 2", title: "North Goa Tour", desc: "Fort Aguada, Calangute, Anjuna and Chapora Fort with a sunset cruise." },
-      { day: "Day 3", title: "South Goa Tour", desc: "Old Goa churches, Dona Paula, Miramar Beach and Colva Beach." },
-      { day: "Day 4", title: "Departure", desc: "Breakfast, some last-minute shopping and airport transfer." }
-    ],
-    inclusions: ["3 nights 3★/4★ hotel", "Daily breakfast", "Airport transfers", "North & South Goa sightseeing", "Sunset cruise ticket", "Private vehicle for tours"],
-    exclusions: ["Flights / trains", "Lunch & dinner", "Water sports", "Personal expenses"]
-  },
-
-  /* --------------------------- 10. ANDAMAN --------------------------- */
-  {
-    id: "andaman",
-    title: "Andaman Island Odyssey",
-    destination: "Port Blair • Havelock • Neil Island",
-    country: "India",
-    duration: "6 Days / 5 Nights",
-    days: 6,
-    price: 42999,
-    oldPrice: 51999,
-    rating: 4.8,
-    reviews: 164,
-    badge: "Island Life",
-    featured: false,
-    categories: ["Domestic", "Beach", "Adventure"],
-    summary: "Radhanagar's white sand, coral reefs and the moving history of Cellular Jail.",
-    image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=80",
-    highlights: [
-      "Radhanagar Beach sunset at Havelock",
-      "Scuba diving / snorkelling at Elephant Beach",
-      "Cellular Jail light & sound show",
-      "Neil Island natural rock bridge",
-      "Private ferry transfers"
-    ],
-    itinerary: [
-      { day: "Day 1", title: "Arrive in Port Blair", desc: "Airport pickup, Corbyn's Cove Beach and the Cellular Jail light & sound show." },
-      { day: "Day 2", title: "Port Blair → Havelock", desc: "Private ferry to Havelock. Sunset at Radhanagar Beach." },
-      { day: "Day 3", title: "Elephant Beach", desc: "Speedboat to Elephant Beach for snorkelling and water sports." },
-      { day: "Day 4", title: "Havelock → Neil Island", desc: "Ferry to Neil Island. Visit Bharatpur Beach and the Natural Rock Bridge." },
-      { day: "Day 5", title: "Neil → Port Blair", desc: "Return ferry, shopping at Aberdeen Bazaar and Chidiya Tapu sunset point." },
-      { day: "Day 6", title: "Departure", desc: "Breakfast and airport transfer." }
-    ],
-    inclusions: ["5 nights 3★ hotels", "Daily breakfast", "All ferry tickets (private)", "Snorkelling at Elephant Beach", "All entry tickets", "Airport transfers"],
-    exclusions: ["Airfare", "Scuba diving charges", "Lunch & dinner", "Personal expenses"]
-  },
-
-  /* --------------------------- 11. VIETNAM --------------------------- */
-  {
-    id: "vietnam",
-    title: "Vietnam Explorer",
-    destination: "Hanoi • Halong Bay • Hoi An",
-    country: "Vietnam",
-    duration: "7 Days / 6 Nights",
-    days: 7,
-    price: 49999,
-    oldPrice: 59999,
-    rating: 4.7,
-    reviews: 143,
-    badge: "New",
-    featured: false,
-    categories: ["International", "Adventure", "Heritage"],
-    summary: "Limestone karsts, lantern-lit old towns and the best street food in Southeast Asia.",
-    image: "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=900&q=80",
-    highlights: [
-      "Overnight luxury cruise in Halong Bay",
-      "Hoi An Ancient Town lantern walk",
-      "Hanoi Old Quarter street food tour",
-      "Ba Na Hills Golden Bridge",
-      "Cooking class with a local family"
-    ],
-    itinerary: [
-      { day: "Day 1", title: "Arrive in Hanoi", desc: "Airport transfer and an evening street food walk through the Old Quarter." },
-      { day: "Day 2", title: "Hanoi City Tour", desc: "Ho Chi Minh Mausoleum, Temple of Literature and Hoan Kiem Lake." },
-      { day: "Day 3", title: "Halong Bay Cruise", desc: "Drive to Halong Bay, board your cruise, kayaking and sunset on the deck." },
-      { day: "Day 4", title: "Halong → Hanoi → Da Nang", desc: "Morning tai-chi on deck, brunch, then flight to Da Nang and transfer to Hoi An." },
-      { day: "Day 5", title: "Hoi An Ancient Town", desc: "Walking tour, Japanese Bridge, tailor shops and a lantern-lit evening by the river." },
-      { day: "Day 6", title: "Ba Na Hills", desc: "Golden Bridge, French Village and the cable car ride. Evening cooking class." },
-      { day: "Day 7", title: "Departure", desc: "Breakfast and transfer to Da Nang airport." }
-    ],
-    inclusions: ["6 nights hotels", "Daily breakfast + Halong meals", "Halong Bay overnight cruise", "Domestic flight Hanoi–Da Nang", "All tours & entry tickets", "Vietnam visa approval letter"],
-    exclusions: ["International airfare", "Visa stamping fee", "Lunch & dinner (unless specified)", "Tips"]
-  },
-
-  /* ---------------------------- 12. JAPAN ---------------------------- */
-  {
-    id: "japan",
-    title: "Japan Cherry Blossom Trail",
-    destination: "Tokyo • Kyoto • Osaka",
-    country: "Japan",
-    duration: "8 Days / 7 Nights",
-    days: 8,
-    price: 149999,
-    oldPrice: 179999,
-    rating: 4.9,
-    reviews: 87,
-    badge: "Bucket List",
-    featured: false,
-    categories: ["International", "Heritage", "Family"],
-    summary: "Bullet trains, ancient temples, neon cities and sakura season at its absolute peak.",
-    image: "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=80",
-    highlights: [
-      "Shinkansen bullet train experience",
-      "Mt. Fuji day trip with Lake Kawaguchi",
-      "Fushimi Inari & Kinkaku-ji in Kyoto",
-      "Osaka Dotonbori food street",
-      "Cherry blossom viewing spots"
-    ],
-    itinerary: [
-      { day: "Day 1", title: "Arrive in Tokyo", desc: "Airport transfer, hotel check-in and an evening at Shibuya Crossing." },
-      { day: "Day 2", title: "Tokyo City Tour", desc: "Senso-ji Temple, Meiji Shrine, Harajuku and Shinjuku." },
-      { day: "Day 3", title: "Mt. Fuji Day Trip", desc: "Lake Kawaguchi, Hakone Ropeway and Owakudani valley." },
-      { day: "Day 4", title: "Tokyo → Kyoto", desc: "Bullet train to Kyoto. Evening walk through Gion district." },
-      { day: "Day 5", title: "Kyoto Sightseeing", desc: "Fushimi Inari, Kinkaku-ji, Arashiyama Bamboo Grove and Nijo Castle." },
-      { day: "Day 6", title: "Kyoto → Osaka", desc: "Day trip to Nara deer park, then transfer to Osaka. Evening at Dotonbori." },
-      { day: "Day 7", title: "Osaka Free Day", desc: "Osaka Castle, Umeda Sky Building and free time for shopping." },
-      { day: "Day 8", title: "Departure", desc: "Breakfast and transfer to Kansai airport." }
-    ],
-    inclusions: ["7 nights 3★/4★ hotels", "Daily breakfast", "7-day JR Pass", "Mt. Fuji day tour", "All temple entry tickets", "Airport transfers"],
-    exclusions: ["International airfare", "Japan visa fees", "Lunch & dinner", "Personal expenses"]
-  }
 ];
 
 
@@ -1895,9 +1686,9 @@ function waLink(pkg) {
 
 I'm interested in the *${pkg.title}* package.
 
-📍 Destination: ${pkg.destination} (${pkg.country})
+📍 Destination: ${pkg.destination}
 🗓️ Duration: ${pkg.duration}
-💰 Price: ${fmt(pkg.price)} per person
+💰 Price: ${fmt(pkg.price)}
 
 Could you please share the full details, available dates and the booking process?
 
@@ -1914,7 +1705,7 @@ function mailLink(pkg) {
 I would like to enquire about the following tour package:
 
 Package   : ${pkg.title}
-Route     : ${pkg.destination}, ${pkg.country}
+Route     : ${pkg.destination}
 Duration  : ${pkg.duration}
 Price     : ${fmt(pkg.price)} per person
 
@@ -1965,12 +1756,11 @@ function cardHTML(p) {
       </div>
       <h3 class="pkg-title">${p.title}</h3>
       <p class="pkg-desc">${p.summary}</p>
-      <div class="pkg-tags">${tags}</div>
       <div class="pkg-price-row">
         <div class="pkg-price">
           <span class="now">${fmt(p.price)}</span>
           ${p.oldPrice ? `<span class="old">${fmt(p.oldPrice)}</span>` : ""}
-          <small>per person</small>
+          <small>${p.guests || 'per person'}</small>
         </div>
         <button class="btn btn-outline btn-sm" data-details="${p.id}">View Details</button>
       </div>
@@ -2028,7 +1818,7 @@ function observeCounters() {
 function renderFeatured() {
   const grid = $("#featuredGrid");
   if (!grid) return;
-  const list = PACKAGES.filter(p => p.featured).slice(0, 6);
+  const list = PACKAGES.filter(p => p.featured).slice(0, 8);
   grid.innerHTML = list.map(cardHTML).join("");
 }
 
@@ -2038,7 +1828,7 @@ function getFiltered() {
   const q = filterState.q.trim().toLowerCase();
   let list = PACKAGES.filter(p => {
     const matchCat = filterState.cat === "All" || p.categories.includes(filterState.cat);
-    const haystack = [p.title, p.destination, p.country, p.summary, ...p.categories].join(" ").toLowerCase();
+    const haystack = [p.title, p.destination, p.summary, ...p.categories].join(" ").toLowerCase();
     const matchQ = !q || haystack.includes(q);
     return matchCat && matchQ;
   });
@@ -2109,7 +1899,7 @@ function openModal(id) {
           <small>Starting from</small>
           <span class="now">${fmt(p.price)}</span>
           ${p.oldPrice ? `<span class="old">${fmt(p.oldPrice)}</span>` : ""}
-          <small style="margin-top:2px"> 04 Adult With + 02 Kids</small>
+          <small style="margin-top:2px">${p.guests || 'Contact for details'}</small>
         </div>
         <div class="m-actions">
           <a class="btn-wa" href="${waLink(p)}" target="_blank" rel="noopener">${waIcon} WhatsApp</a>
@@ -2246,14 +2036,6 @@ function applyConfig() {
 
   $("#year").textContent = new Date().getFullYear();
 
-  // hero search selects
-  const cats = [...new Set(PACKAGES.flatMap(p => p.categories))].sort();
-  $("#sbCat").innerHTML = `<option value="All">All Categories</option>` +
-    cats.map(c => `<option value="${c}">${c}</option>`).join("");
-
-  // destination datalist
-  $("#destList").innerHTML = [...new Set(PACKAGES.map(p => p.country))]
-    .map(c => `<option value="${c}">`).join("");
 }
 
 function bindEvents() {
@@ -2265,18 +2047,63 @@ function bindEvents() {
     $("#hamburger").setAttribute("aria-expanded", String(open));
   });
 
-  /* ---- hero search ---- */
-  $("#heroSearch").addEventListener("submit", e => {
+/* =========================================
+   SMART HERO SEARCH (Without Category)
+   ========================================= */
+const heroSearchForm = document.getElementById("heroSearch");
+if (heroSearchForm) {
+  heroSearchForm.addEventListener("submit", function(e) {
     e.preventDefault();
-    filterState.q = $("#sbDest").value;
-    filterState.cat = $("#sbCat").value;
-    $("#pkgSearch").value = filterState.q;
-    renderChips();
-    renderPackages();
-    location.hash = "#packages";
-    if (location.hash === "#packages") navigate();
-  });
+    
+    const destInput = document.getElementById("sbDest");
+    const searchQuery = destInput ? destInput.value.toLowerCase().trim() : "";
 
+    if (searchQuery === "") {
+      window.location.hash = "#packages"; // Khali search par direct packages page
+      return;
+    }
+
+    // Check karein ki user ka search word package me hai ya nahi
+    const matchFound = PACKAGES.some(function(pkg) {
+      let packageText = (
+        pkg.title + " " + 
+        pkg.destination + " " + 
+        pkg.categories.join(" ") + " " + 
+        (pkg.summary || "") + " " + 
+        (pkg.highlights ? pkg.highlights.join(" ") : "")
+      ).toLowerCase();
+
+      return packageText.includes(searchQuery);
+    });
+
+    if (matchFound) {
+      // Agar package mila toh packages page par bhejein
+      window.location.hash = "#packages";
+      
+      setTimeout(function() {
+        const pkgSearchInput = document.getElementById("pkgSearch");
+        if (pkgSearchInput) {
+          pkgSearchInput.value = destInput.value;
+          pkgSearchInput.dispatchEvent(new Event("input"));
+        }
+      }, 300); 
+    } else {
+      // Agar package nahi mila toh Plan My Trip (Contact) par bhejein
+      alert("We don't have a fixed package for '" + destInput.value + "'. Let's plan a custom trip for you!");
+      window.location.hash = "#contact";
+      
+      setTimeout(function() {
+        const contactDest = document.getElementById("fDest");
+        const contactMsg = document.getElementById("fMsg");
+        
+        if (contactDest) contactDest.value = destInput.value;
+        if (contactMsg) {
+          contactMsg.value = "Hi, I am looking for a customized trip to " + destInput.value + ". Please share some details.";
+        }
+      }, 300);
+    }
+  });
+}
   /* ---- packages page search ---- */
   $("#pkgSearch").addEventListener("input", e => {
     filterState.q = e.target.value;
@@ -2387,6 +2214,34 @@ Looking forward to hearing from you. Thank you!`;
   observeReveals();
   observeCounters();
 })();
+/* =========================================
+   ABOUT US IMAGE AUTO-SLIDER (Har 3 second)
+   ========================================= */
+const aboutImages = [
+  "https://images.unsplash.com/photo-1566323124805-757e5c41d37c?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D", // Image 1 (Current)
+  "https://images.unsplash.com/photo-1641319626759-cc9ea5b18107?q=80&w=327&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D", // Image 2 (Apni pasand ki daalein)
+  "https://images.unsplash.com/photo-1712733900711-d0b929d0d7cc?q=80&w=377&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D", // Image 3 (Apni pasand ki daalein)
+  "https://images.unsplash.com/photo-1699042921538-6d03a8df9631?q=80&w=362&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D", // Image 3 (Apni pasand ki daalein)
+  "https://images.unsplash.com/photo-1627894483216-2138af692e32?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"  // Image 3 (Apni pasand ki daalein)
+];
+
+let currentImgIndex = 0;
+const sliderElement = document.getElementById('aboutSliderImg');
+
+if (sliderElement) {
+  setInterval(() => {
+    // Fade out effect
+    sliderElement.style.opacity = '0';
+    
+    // Image change aur fade in
+    setTimeout(() => {
+      currentImgIndex = (currentImgIndex + 1) % aboutImages.length;
+      sliderElement.src = aboutImages[currentImgIndex];
+      sliderElement.style.opacity = '1';
+    }, 600); // 600ms delay (CSS transition ke barabar)
+    
+  }, 5000); // 5000ms = 5 Seconds
+}
 </script>
 
 </body>
