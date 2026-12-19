@@ -3,14 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>thetrip.in — Premium Tour & Travel Packages</title>
-<meta name="description" content="Handcrafted domestic & international tour packages with 24x7 support. Book Kedarnath, vanarasi, MANALI and more.">
+<title>TheTrip - Premium Tour & Travel Packages</title>
+<link rel="icon" type="image/svg+xml" href="trip.png">
+<meta name="description" content="Explore domestic and international tour packages with TheTrip.in Book Kedarnath, Varanasi, Ayodhya, Manali and more with customized itineraries, affordable travel options and 24/7 customer support.">
+<meta property="og:site_name" content="TheTrip">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-<style>
+<style>	
 /* =========================================================
    DESIGN TOKENS
    ========================================================= */
@@ -27,7 +29,7 @@
   --line:#E7E2D9;
   --green:#0dd456;
   --logo-blue:#1462A8;
-  --radius:18px;
+  --raadius:18px;
   --radius-sm:12px;
   --shadow-sm:0 4px 18px rgba(17, 52, 82, 0.07);
   --shadow-md:0 14px 40px rgba(10,29,46,.12);
@@ -97,7 +99,7 @@ h3{font-size:clamp(1.15rem,1.7vw,1.4rem)}
 /* The Logo */
 .logo{display:flex;align-items:center;gap:.6rem;color:#fff;text-decoration:none;}
 .logo-icon{
-  width:42px;height:42px;flex:0 0 auto;
+  width:200px;height:52px;flex:0 0 auto;
   color:var(--logo-blue);
   transition:transform .4s var(--ease);
 }
@@ -843,7 +845,8 @@ html, body{max-width:100%;overflow-x:hidden}
   .nav-link{padding:.85rem .95rem;font-size:.98rem;border-radius:10px;color:#fff !important}
   .nav-link:hover,.nav-link.active{background:rgba(255,255,255,.07)}
   .nav-link::after{display:none}
-  .hamburger{display:flex;z-index:210}
+  .hamburger{display:flex;z-index:210;align-items:center;
+  justify-content:center;}
   .header-cta .btn{display:none}
 }
 
@@ -868,7 +871,7 @@ html, body{max-width:100%;overflow-x:hidden}
   /* Header */
   .site-header{padding:10px 0}
   .site-header.solid{padding:6px 0}
-  .logo-icon{width:34px;height:34px}
+  .logo-icon{width:330px;height:100px;object-fit:contain;object-position:left center;flex-shrink:0;}
   .logo-brand-text{font-size:1.3rem}
 
   /* Hero */
@@ -1023,12 +1026,15 @@ html, body{max-width:100%;overflow-x:hidden}
   .hero-stat span{font-size:.56rem}
   .btn{padding:.7rem 1.1rem;font-size:.82rem}
   .logo-brand-text{font-size:1.2rem}
-  .logo-icon{width:30px;height:30px}
+  .logo-icon{width:180px;height:50px;object-fit:contain}
 }
 
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
   .reveal{opacity:1;transform:none}
+}
+.logo-brand-text{
+  display:none;
 }
 </style>
 </head>
@@ -1041,14 +1047,7 @@ html, body{max-width:100%;overflow-x:hidden}
     
     <!-- NEW THETRIP.IN STYLE LOGO -->
     <a href="#home" class="logo" aria-label="Home">
-      <svg class="logo-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <!-- Map Pin -->
-        <path d="M50 6C26 6 8 26 8 50C8 78 50 96 50 96C50 96 92 78 92 50C92 26 74 6 50 6Z" fill="#1462A8"/>
-        <!-- Airplane (scaled, rotated, positioned inside pin) -->
-        <g transform="translate(50, 48) scale(2.90) rotate(60) translate(-12, -12)">
-          <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" fill="#ffffff"/>
-        </g>
-      </svg>
+      <img class="logo-icon" src="logooo.png" alt="thetrip.in logo">
       <span class="logo-brand-text" id="brandName">thetrip.in</span>
     </a>
 
@@ -1090,8 +1089,8 @@ html, body{max-width:100%;overflow-x:hidden}
         <span class="hero-eyebrow reveal"> ✦ A Journey of Trust, Experience & Excellence </span>
         <h1 class="reveal d1">Travel That Touches<em> the Soul</em></h1>
         <p class="hero-sub reveal d2">
-          Discover the Soul of India with Varanasi’s Premier Travel Experts ✨
-		  From sacred steps along the Ganges to romantic escapes and solo adventures, we craft seamless, unforgettable journeys tailored just for you. 🗺️
+          Discover the Soul of India with Varanasi’s Premier Travel Experts 
+		  From sacred steps along the Ganges to romantic escapes and solo adventures, we craft seamless, unforgettable journeys tailored just for you.
         </p>
 
         <form class="searchbar reveal d3" id="heroSearch" autocomplete="off">
@@ -1114,7 +1113,7 @@ html, body{max-width:100%;overflow-x:hidden}
           <div class="hero-stat"><b data-count="250" data-suffix="+">0</b><span>Happy Travellers</span></div>
           <div class="hero-stat"><b data-count="25" data-suffix="+">0</b><span>Destinations</span></div>
           <div class="hero-stat"><b data-count="5" data-suffix=" Yrs">0</b><span>Of Experience</span></div>
-          <div class="hero-stat"><b data-count="49" data-suffix="/5">0</b><span>Average Rating</span></div>
+          <div class="hero-stat"><b>4.9/5</b><span>Average Rating</span></div>
         </div>
       </div>
     </section>
@@ -1209,14 +1208,24 @@ html, body{max-width:100%;overflow-x:hidden}
         <div><b>— RAJESH & RAGINI, GHAZIABAD</b><span>Kashi Vishwanath · 6 Days</span></div>
       </div>
     </div>
-	</div>
     
-  
+	<!-- Card 4 -->
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p>We recently booked our family trip to Manali through Trip In, and it was an absolutely awesome experience! From day one, everything was well-planned and perfectly organised.The team took great care of everything—our stay was comfortable, the food was delicious, and the sightseeing tours were seamless. The best part? We got all of this top-notch service at a very reasonable and budget-friendly price. My entire family had an amazing time and created memories for a lifetime. A huge thank you to Trip In for making this trip so beautiful and memorable. Will definitely book with them again!</p>
+      <div class="testi-user">
+        <div class="avatar">A</div>
+        <div><b>— Avinash, Varanasi </b><span>Manali · 6 Days</span></div>
+      </div>
+    </div>
+	</div>
+	
   <!-- Dots (Niche wale bindu) -->
   <div class="testi-dots" id="testiDots">
     <span class="dot active" onclick="goToTesti(0)"></span>
     <span class="dot" onclick="goToTesti(1)"></span>
     <span class="dot" onclick="goToTesti(2)"></span>
+	<span class="dot" onclick="goToTesti(3)"></span>
   </div>
 </div>
       </div>
@@ -1452,12 +1461,7 @@ html, body{max-width:100%;overflow-x:hidden}
     <div class="footer-grid">
       <div class="footer-brand">
         <a href="#home" class="logo">
-          <svg class="logo-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M50 6C26 6 8 26 8 50C8 78 50 96 50 96C50 96 92 78 92 50C92 26 74 6 50 6Z" fill="#1462A8"/>
-            <g transform="translate(50, 48) scale(2.90) rotate(60) translate(-12, -12)">
-              <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" fill="#ffffff"/>
-            </g>
-          </svg>
+          <img class="logo-icon" src="logooo.png" alt="thetrip.in logo">
           <span class="logo-brand-text" id="brandName2">thetrip.in</span>
         </a>
         <p id="footerTagline">Crafting journeys, creating memories. Premium tour packages with honest pricing and 24×7 human support.</p>
@@ -1728,7 +1732,7 @@ const PACKAGES = [
   /* --------------------------- 6. Ayodhya --------------------------- */
   {
     id: "Ayodhya",
-    title: "Varanasi (Kashi), Prayagraj & Ayodhya package",
+    title: "Varanasi (Kashi), Prayagraj & Ayodhya Package",
     destination: "Varanasi • Prayagraj • Ayodhya",	
     duration: "4 Days / 3 Nights",
     days: 4,
@@ -1758,7 +1762,7 @@ const PACKAGES = [
   /* -------------------------- 7. kathmandu --------------------------- */
   {
     id: "kathmandu",
-    title: "gorakhpur to kathmandu package",
+    title: "Gorakhpur to Kathmandu Package",
     destination: "gorakhpur • kathmandu",
     duration: "6 Days / 5 Nights",
     days: 6,
